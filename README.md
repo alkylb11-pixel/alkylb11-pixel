@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/29420785/README.md)
+[Uploading README (1).md…]()
 <div align="center">
 
 <!-- HEADER -->
@@ -50,16 +50,10 @@
 
 ## `03` — Интерактивные проекты
 
-<!-- 
-  Добавь свои проекты в таблицу ниже.
-  Формат: | Название | Описание | Ссылка |
--->
-
-| Проект | Описание | Ссылка |
-|--------|----------|--------|
-| 🔐 VPN App | Интерактивный прототип мобильного VPN-клиента | _скоро_ |
-| 💳 Fintech Dashboard | Финансовый дашборд с анимированным UI | _скоро_ |
-| ⚡ [Твой проект] | [Описание] | [→ Открыть](https://github.com/alkylb11-pixel) |
+| Проект | Описание | Стек | Ссылка |
+|--------|----------|------|--------|
+| 🔐 MaketVPN | Полноценный интерактивный прототип мобильного VPN-приложения — splash-экран, анимации подключения, тёмная тема, Pro-режим, выбор серверов | HTML · CSS · JS · Claude AI | [→ Открыть](https://alkylb11-pixel.github.io/maket-vpn/veepeen.html) |
+| 💳 Fintech Dashboard | Финансовый дашборд с анимированным UI | _скоро_ | _скоро_ |
 
 <br/>
 
@@ -70,7 +64,7 @@
 <br/>
 
 [![Gmail](https://img.shields.io/badge/alkylb11@gmail.com-0D0D0D?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:alkylb11@gmail.com)&nbsp;
-[![Telegram](https://img.shields.io/badge/@wwzawozik-0D0D0D?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/wwzawozik)
+[![Telegram](https://img.shields.io/badge/@wwzawwozik-0D0D0D?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/wwzawwozik)
 
 <br/>
 
